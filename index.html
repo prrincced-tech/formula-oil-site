@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ru" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>FORMULA OIL — Профессиональная замена масла и фильтров</title>
+  <meta name="description" content="Сервисный центр FORMULA OIL: быстрая и профессиональная замена моторного масла, масляных, топливных и воздушных фильтров. Запись без очередей." />
+  <meta name="theme-color" content="#0A0A0B" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20100%20100'%3E%3Crect%20width%3D'100'%20height%3D'100'%20rx%3D'24'%20fill%3D'%230A0A0B'%2F%3E%3Cpath%20d%3D'M50%2020%20C50%2020%2029%2047%2029%2064%20a21%2021%200%200%200%2042%200%20C71%2047%2050%2020%2050%2020%20Z'%20fill%3D'%23EBBB57'%2F%3E%3C%2Fsvg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs><linearGradient id="oilgrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EBBB57" /><stop offset="1" stop-color="#8A5A16" /></linearGradient></defs>
+  </svg>
+
+  <div class="bg-fx" aria-hidden="true"><span class="glow glow--1"></span><span class="glow glow--2"></span><span class="grain"></span></div>
+
+  <!-- PRELOADER -->
+  <div class="preloader" role="status" aria-label="Загрузка"><video class="preloader__video" src="assets/video/intro.mp4" muted playsinline webkit-playsinline preload="auto" aria-hidden="true"></video></div>
+
+  <div class="transition" aria-hidden="true">
+    <svg class="transition__mark" viewBox="0 0 100 100"><path class="drop-fill" d="M50 8 C50 8 22 42 22 63 a28 28 0 0 0 56 0 C78 42 50 8 50 8 Z" /><path class="drop" d="M50 8 C50 8 22 42 22 63 a28 28 0 0 0 56 0 C78 42 50 8 50 8 Z" /></svg>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container container--wide">
+      <a class="logo" href="index.html" aria-label="FORMULA OIL — главная"><img class="logo__img" src="assets/img/logo-mark.png" alt="FORMULA OIL — замена масла и фильтров" decoding="async" /></a>
+      <div class="header__actions">
+        <div class="header__phones">
+          <span class="header__phones-ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2c.3-.28.7-.37 1.02-.24 1.12.37 2.33.57 3.58.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.4 21 3 13.6 3 4.5 3 3.95 3.45 3.5 4 3.5H7.5c.55 0 1 .45 1 1 0 1.25.2 2.46.57 3.58.13.32.04.72-.24 1L6.6 10.8z"/></svg></span>
+          <span class="header__phones-list">
+            <a href="#">+7 (900) 085-53-53</a>
+            <a href="#">+7 (900) 086-53-53</a>
+          </span>
+        </div>
+        <a class="btn btn--primary" href="contacts.html#zapys">Записаться
+          <svg class="btn__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <button class="burger" aria-label="Меню"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu">
+    <nav class="mobile-menu__nav">
+      <a href="index.html">Главная <i>01</i></a>
+      <a href="services.html">Услуги <i>02</i></a>
+      <a href="about.html">О нас <i>03</i></a>
+      <a href="contacts.html">Контакты <i>04</i></a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <span>ул. Промышленная, 178</span><span>Пн–Сб · 9:00–21:00</span><a href="#">+7 (900) 085-53-53</a>
+    </div>
+  </div>
+
+  <!-- Floating phone: expands a compact panel with the two numbers -->
+  <div class="phone-fab" data-phone-fab>
+    <div class="phone-fab__panel">
+      <a href="#">+7 (900) 085-53-53</a>
+      <a href="#">+7 (900) 086-53-53</a>
+    </div>
+    <button class="phone-fab__btn" type="button" aria-label="Показать номера телефонов" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2c.3-.28.7-.37 1.02-.24 1.12.37 2.33.57 3.58.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.4 21 3 13.6 3 4.5 3 3.95 3.45 3.5 4 3.5H7.5c.55 0 1 .45 1 1 0 1.25.2 2.46.57 3.58.13.32.04.72-.24 1L6.6 10.8z"/></svg>
+    </button>
+  </div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__media"><img src="assets/img/gallery/engine-2.jpg" alt="Макросъёмка двигателя автомобиля" fetchpriority="high" decoding="async" /></div>
+      <div class="container container--wide">
+        <div class="hero__grid">
+          <div class="hero__main">
+            <h1 class="hero__title">
+              <span class="line"><span>Замена масла</span></span>
+              <span class="line"><span>для тех, кто</span></span>
+              <span class="line"><span><em>слышит</em> свой <span class="outline">мотор</span></span></span>
+            </h1>
+            <div class="hero__bottom">
+              <div class="hero__lead-wrap">
+                <p class="lead" data-hero>Быстрая и профессиональная замена моторного масла, масляных, топливных и воздушных фильтров. Запись на время — без очередей и лишнего ожидания.</p>
+              </div>
+              <div class="hero__stats" data-hero>
+                <div class="stat"><b><span data-count="12">0</span><span class="plus">+</span></b><span>лет опыта</span></div>
+                <div class="stat"><b><span data-count="20">0</span><span class="unit">мин</span></b><span>средняя замена</span></div>
+                <div class="stat"><b><span data-count="6000">0</span><span class="plus">+</span></b><span>обслуженных авто</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="hero__side" aria-hidden="true">Formula Oil — сервис масла</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" data-speed="34">
+        <span>Синтетика</span><span class="outline">Замена масла</span><span>Масляный фильтр</span><span class="outline">Воздушный фильтр</span><span>Топливный фильтр</span><span class="outline">Диагностика</span>
+        <span>Синтетика</span><span class="outline">Замена масла</span><span>Масляный фильтр</span><span class="outline">Воздушный фильтр</span><span>Топливный фильтр</span><span class="outline">Диагностика</span>
+      </div>
+    </div>
+
+    <!-- APPROACH / MANIFEST -->
+    <section class="section section--tight" id="approach">
+      <div class="container container--wide">
+        <div class="approach">
+          <div class="approach__lead">
+            <span class="kicker" data-reveal>Наш подход</span>
+            <h2 class="h-xl" data-reveal>Мы не просто сливаем старое масло — мы <em class="hl">продлеваем жизнь</em> вашего двигателя.</h2>
+          </div>
+          <div class="approach__note" data-reveal data-delay="0.1">
+            <p>FORMULA OIL — это сервис, где каждая замена проходит по чёткому протоколу: подбор материалов под ваш двигатель, контроль уровня жидкостей и бесплатная диагностика ключевых узлов. Внимательно, честно и по расписанию.</p>
+            <a class="link-arrow" href="about.html">Узнать больше о нас
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+
+        <div class="approach-grid" data-reveal-group>
+          <article class="acard">
+            <span class="acard__n">01</span>
+            <span class="acard__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l2.4 5.4L20 8.3l-4 3.9.95 5.8L12 15.3 7.05 18l.95-5.8-4-3.9 5.6-.9L12 2z"/></svg></span>
+            <h3>Оригинальные материалы</h3>
+            <p>Масла и фильтры только проверенных производителей — с гарантией происхождения.</p>
+          </article>
+          <article class="acard">
+            <span class="acard__n">02</span>
+            <span class="acard__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
+            <h3>Бесплатная диагностика</h3>
+            <p>Проверяем уровень жидкостей, состояние фильтров и ключевые узлы при каждой замене.</p>
+          </article>
+          <article class="acard">
+            <span class="acard__n">03</span>
+            <span class="acard__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <h3>Запись на время</h3>
+            <p>Приезжаете к назначенному часу — без очередей и лишнего ожидания.</p>
+          </article>
+          <article class="acard">
+            <span class="acard__n">04</span>
+            <span class="acard__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span>
+            <h3>Гарантия на работы</h3>
+            <p>Отвечаем за результат: фиксированная стоимость и гарантия на выполненные работы.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES PREVIEW -->
+    <section class="section" id="services">
+      <div class="container container--wide">
+        <div class="section-head section-head--split">
+          <div class="section-head__l">
+            <span class="kicker" data-reveal>Наши услуги</span>
+            <h2 class="h-xl" data-reveal data-delay="0.05">Полный уход за системой смазки</h2>
+          </div>
+          <span class="sec-index" data-reveal><b>01</b> / 04 направления</span>
+        </div>
+
+        <div class="grid grid--2" data-reveal-group>
+          <article class="svc svc--tall">
+            <img src="assets/img/services/oil-2.jpg" alt="Заливка свежего моторного масла" decoding="async" loading="lazy" />
+            <span class="svc__tag">01 · Масло</span><span class="svc__price">от 500 ₽</span>
+            <div class="svc__body"><h3>Замена моторного масла</h3><p>Подбор и замена оригинального синтетического или полусинтетического масла под ваш двигатель и стиль езды.</p></div>
+          </article>
+          <div class="grid" style="gap:22px">
+            <article class="svc">
+              <img src="assets/img/services/filter-1.jpg" alt="Замена фильтров" decoding="async" loading="lazy" />
+              <span class="svc__tag">02 · Фильтры</span><span class="svc__price">от 200 ₽</span>
+              <div class="svc__body"><h3>Замена фильтров</h3><p>Масляные, топливные, воздушные и салонные — проверенные производители.</p></div>
+            </article>
+            <article class="svc">
+              <img src="assets/img/gallery/engine-1.jpg" alt="Диагностика двигателя" decoding="async" loading="lazy" />
+              <span class="svc__tag">03 · Диагностика</span><span class="svc__price">бесплатно</span>
+              <div class="svc__body"><h3>Экспресс-диагностика</h3><p>Проверка уровня жидкостей, утечек и ключевых узлов при каждом визите.</p></div>
+            </article>
+          </div>
+        </div>
+        <div style="margin-top:22px" data-reveal>
+          <article class="svc" style="min-height:300px">
+            <img src="assets/img/services/mechanic-3.jpg" alt="Комплексное обслуживание" decoding="async" loading="lazy" />
+            <span class="svc__tag">04 · Комплекс</span><span class="svc__price">от 1 200 ₽</span>
+            <div class="svc__body" style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px">
+              <div><h3>Промывка системы и комплексное ТО</h3><p>Промывка системы смазки, замена технических жидкостей и плановое ТО «под ключ».</p></div>
+              <a class="link-arrow" href="services.html">Все услуги <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOWCASE full-bleed -->
+    <section class="showcase bleed">
+      <img src="assets/img/wide/shop-1.jpg" alt="Атмосфера сервисного бокса" decoding="async" loading="lazy" />
+      <div class="container container--wide">
+        <div class="showcase__inner">
+          <span class="kicker" data-reveal>Атмосфера сервиса</span>
+          <h2 class="h-xl" data-reveal data-delay="0.05">Место, где техника<br />встречает заботу</h2>
+          <p class="lead" data-reveal data-delay="0.1">Оборудованный бокс, профессиональный инструмент и мастера, которые любят своё дело. Пока мы ухаживаем за вашим авто — вы отдыхаете за кофе.</p>
+          <div data-reveal data-delay="0.15"><a class="btn btn--ghost btn--lg" href="about.html">О сервисе</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY US -->
+    <section class="section">
+      <div class="container container--wide">
+        <div class="split">
+          <div class="split__body">
+            <span class="kicker" data-reveal>Почему выбирают нас</span>
+            <h2 class="h-lg" data-reveal data-delay="0.05">Сервис, в котором<br />чувствуется забота</h2>
+            <div class="features">
+              <div class="feature" data-reveal><span class="feature__n">01</span><div class="feature__c"><h4>Запись на время</h4><p>Приезжаете к назначенному часу — никаких очередей и потерянного времени.</p></div></div>
+              <div class="feature" data-reveal data-delay="0.05"><span class="feature__n">02</span><div class="feature__c"><h4>Оригинальные материалы</h4><p>Работаем только с качественными маслами и фильтрами проверенных производителей.</p></div></div>
+              <div class="feature" data-reveal data-delay="0.1"><span class="feature__n">03</span><div class="feature__c"><h4>Прозрачные цены</h4><p>Фиксированная стоимость работ, которую вы видите заранее. Без скрытых доплат.</p></div></div>
+              <div class="feature" data-reveal data-delay="0.15"><span class="feature__n">04</span><div class="feature__c"><h4>Комфортная зона ожидания</h4><p>Уютное пространство и кофе, пока мы ухаживаем за вашим авто.</p></div></div>
+            </div>
+          </div>
+          <div class="split__media" data-reveal="scale">
+            <img src="assets/img/services/dip-1.jpg" alt="Проверка уровня масла по щупу" decoding="async" loading="lazy" />
+            <div class="split__badge"><b><span data-count="100">0</span><span class="unit" style="font-size:0.5em;color:var(--accent-2)">%</span></b><span>клиентов возвращаются<br />на плановое ТО</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STAT STRIP full-bleed -->
+    <div class="bleed" style="border-block:1px solid var(--line);background:var(--bg-2)">
+      <div class="container container--wide">
+        <div class="stat-strip__head">
+          <div data-reveal><span class="kicker">Цифры, которые говорят</span></div>
+          <p class="text-muted" data-reveal style="font-size:14px;max-width:320px">Десятки лет суммарного опыта и тысячи авто, которым мы продлили жизнь.</p>
+        </div>
+        <div class="stat-strip" data-reveal-group>
+          <div class="cell"><b><span data-count="6000">0</span><span class="plus">+</span></b><span>обслуженных автомобилей</span></div>
+          <div class="cell"><b><span data-count="20">0</span><span class="unit">мин</span></b><span>среднее время замены масла</span></div>
+          <div class="cell"><b><span data-count="100">0</span><span class="plus">+</span></b><span>довольных клиентов каждый месяц</span></div>
+          <div class="cell"><b><span data-count="12">0</span></b><span>лет на рынке</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROCESS -->
+    <section class="section">
+      <div class="container container--wide">
+        <div class="section-head section-head--center" data-reveal>
+          <span class="kicker kicker--center">Как это работает</span>
+          <h2 class="h-xl">Четыре шага к<br />здоровому двигателю</h2>
+        </div>
+        <div class="steps" data-reveal-group>
+          <div class="step"><div class="step__n">01</div><h4>Запись</h4><p>Выбираете удобное время онлайн или по телефону за минуту.</p></div>
+          <div class="step"><div class="step__n">02</div><h4>Подбор</h4><p>Мастер подбирает масло и фильтры именно под ваш автомобиль.</p></div>
+          <div class="step"><div class="step__n">03</div><h4>Замена</h4><p>Аккуратная замена за 15–25 минут с контролем качества.</p></div>
+          <div class="step"><div class="step__n">04</div><h4>Контроль</h4><p>Бесплатная проверка жидкостей и рекомендации на будущее.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section section--tight" style="background:var(--bg-2);border-block:1px solid var(--line)">
+      <div class="container container--wide">
+        <div class="section-head section-head--split">
+          <div class="section-head__l"><span class="kicker" data-reveal>Отзывы клиентов</span><h2 class="h-lg" data-reveal data-delay="0.05">Более 100 довольных<br />водителей каждый месяц</h2></div>
+          <span class="sec-index" data-reveal>★ 4.9 / 5 · Google</span>
+        </div>
+      </div>
+      <div class="reviews-marquee bleed" data-reveal>
+        <div class="reviews-track" data-speed="90">
+          <div class="quote"><span class="quote__mark">“</span><p>Записался вечером, приехал утром — за 20 минут всё сделали. Показали старое масло, объяснили состояние фильтров. Очень профессионально.</p><div class="quote__by"><span class="quote__ava"><img src="assets/img/faces/person-4.jpg" alt="" decoding="async" loading="lazy" /></span><div><b>Александр К.</b><span>Volkswagen Passat</span></div></div><span class="quote__stars">★★★★★</span></div>
+          <div class="quote"><span class="quote__mark">“</span><p>Наконец-то сервис, где не нужно сидеть в очереди полдня. Всё по времени, чисто, культурно. Кофе, пока ждёшь, — приятная мелочь.</p><div class="quote__by"><span class="quote__ava"><img src="assets/img/faces/person-2.jpg" alt="" decoding="async" loading="lazy" /></span><div><b>Ирина М.</b><span>Toyota RAV4</span></div></div><span class="quote__stars">★★★★★</span></div>
+          <div class="quote"><span class="quote__mark">“</span><p>Цену назвали сразу и не изменили после работы. Посоветовали, какое масло лучше заливать в следующий раз. Теперь обслуживаюсь только здесь.</p><div class="quote__by"><span class="quote__ava"><img src="assets/img/faces/person-7.jpg" alt="" decoding="async" loading="lazy" /></span><div><b>Дмитрий П.</b><span>Skoda Octavia</span></div></div><span class="quote__stars">★★★★★</span></div>
+          <div class="quote"><span class="quote__mark">“</span><p>Очень внимательные ребята. Проверили не только масло, но и все жидкости. Нашли небольшую утечку, о которой я даже не знала.</p><div class="quote__by"><span class="quote__ava"><img src="assets/img/faces/person-1.jpg" alt="" decoding="async" loading="lazy" /></span><div><b>Наталья С.</b><span>Hyundai Tucson</span></div></div><span class="quote__stars">★★★★★</span></div>
+          <div class="quote"><span class="quote__mark">“</span><p>Быстро, аккуратно, без навязывания лишнего. Именно то, что нужно. Рекомендую всем знакомым.</p><div class="quote__by"><span class="quote__ava"><img src="assets/img/faces/person-9.jpg" alt="" decoding="async" loading="lazy" /></span><div><b>Оксана В.</b><span>Renault Megane</span></div></div><span class="quote__stars">★★★★★</span></div>
+          <div class="quote"><span class="quote__mark">“</span><p>Обслуживаю здесь два авто уже третий год. Ни разу не подвели. Всегда честно и по совести.</p><div class="quote__by"><span class="quote__ava"><img src="assets/img/faces/person-3.jpg" alt="" decoding="async" loading="lazy" /></span><div><b>Юлия К.</b><span>Nissan Qashqai</span></div></div><span class="quote__stars">★★★★★</span></div>
+          <div class="quote"><span class="quote__mark">“</span><p>Приятно, когда к твоей машине относятся бережно. Всё объяснили простыми словами, показали, что и зачем.</p><div class="quote__by"><span class="quote__ava"><img src="assets/img/faces/person-11.jpg" alt="" decoding="async" loading="lazy" /></span><div><b>Татьяна Л.</b><span>Mazda CX-5</span></div></div><span class="quote__stars">★★★★★</span></div>
+          <div class="quote"><span class="quote__mark">“</span><p>Удобная онлайн-запись, напомнили о визите. Замена заняла меньше получаса. Сервис на уровне.</p><div class="quote__by"><span class="quote__ava"><img src="assets/img/faces/person-13.jpg" alt="" decoding="async" loading="lazy" /></span><div><b>Марина Д.</b><span>Kia Sportage</span></div></div><span class="quote__stars">★★★★★</span></div>
+          <div class="quote"><span class="quote__mark">“</span><p>Делали комплекс — масло и три фильтра. Цена вышла адекватная, а разницу в работе двигателя было слышно сразу.</p><div class="quote__by"><span class="quote__ava"><img src="assets/img/faces/person-12.jpg" alt="" decoding="async" loading="lazy" /></span><div><b>Светлана Р.</b><span>Audi A4</span></div></div><span class="quote__stars">★★★★★</span></div>
+          <div class="quote"><span class="quote__mark">“</span><p>Культура общения на высоте. Посоветовали интервал замены под мой стиль езды. Очень довольна результатом.</p><div class="quote__by"><span class="quote__ava"><img src="assets/img/faces/person-5.jpg" alt="" decoding="async" loading="lazy" /></span><div><b>Людмила Ф.</b><span>Ford Kuga</span></div></div><span class="quote__stars">★★★★★</span></div>
+          <div class="quote" aria-hidden="true"><span class="quote__mark">“</span><p>Записался вечером, приехал утром — за 20 минут всё сделали. Показали старое масло, объяснили состояние фильтров. Очень профессионально.</p><div class="quote__by"><span class="quote__ava"><img src="assets/img/faces/person-4.jpg" alt="" decoding="async" loading="lazy" /></span><div><b>Александр К.</b><span>Volkswagen Passat</span></div></div><span class="quote__stars">★★★★★</span></div>
+          <div class="quote" aria-hidden="true"><span class="quote__mark">“</span><p>Наконец-то сервис, где не нужно сидеть в очереди полдня. Всё по времени, чисто, культурно. Кофе, пока ждёшь, — приятная мелочь.</p><div class="quote__by"><span class="quote__ava"><img src="assets/img/faces/person-2.jpg" alt="" decoding="async" loading="lazy" /></span><div><b>Ирина М.</b><span>Toyota RAV4</span></div></div><span class="quote__stars">★★★★★</span></div>
+          <div class="quote" aria-hidden="true"><span class="quote__mark">“</span><p>Цену назвали сразу и не изменили после работы. Посоветовали, какое масло лучше заливать в следующий раз. Теперь обслуживаюсь только здесь.</p><div class="quote__by"><span class="quote__ava"><img src="assets/img/faces/person-7.jpg" alt="" decoding="async" loading="lazy" /></span><div><b>Дмитрий П.</b><span>Skoda Octavia</span></div></div><span class="quote__stars">★★★★★</span></div>
+          <div class="quote" aria-hidden="true"><span class="quote__mark">“</span><p>Очень внимательные ребята. Проверили не только масло, но и все жидкости. Нашли небольшую утечку, о которой я даже не знала.</p><div class="quote__by"><span class="quote__ava"><img src="assets/img/faces/person-1.jpg" alt="" decoding="async" loading="lazy" /></span><div><b>Наталья С.</b><span>Hyundai Tucson</span></div></div><span class="quote__stars">★★★★★</span></div>
+          <div class="quote" aria-hidden="true"><span class="quote__mark">“</span><p>Быстро, аккуратно, без навязывания лишнего. Именно то, что нужно. Рекомендую всем знакомым.</p><div class="quote__by"><span class="quote__ava"><img src="assets/img/faces/person-9.jpg" alt="" decoding="async" loading="lazy" /></span><div><b>Оксана В.</b><span>Renault Megane</span></div></div><span class="quote__stars">★★★★★</span></div>
+          <div class="quote" aria-hidden="true"><span class="quote__mark">“</span><p>Обслуживаю здесь два авто уже третий год. Ни разу не подвели. Всегда честно и по совести.</p><div class="quote__by"><span class="quote__ava"><img src="assets/img/faces/person-3.jpg" alt="" decoding="async" loading="lazy" /></span><div><b>Юлия К.</b><span>Nissan Qashqai</span></div></div><span class="quote__stars">★★★★★</span></div>
+          <div class="quote" aria-hidden="true"><span class="quote__mark">“</span><p>Приятно, когда к твоей машине относятся бережно. Всё объяснили простыми словами, показали, что и зачем.</p><div class="quote__by"><span class="quote__ava"><img src="assets/img/faces/person-11.jpg" alt="" decoding="async" loading="lazy" /></span><div><b>Татьяна Л.</b><span>Mazda CX-5</span></div></div><span class="quote__stars">★★★★★</span></div>
+          <div class="quote" aria-hidden="true"><span class="quote__mark">“</span><p>Удобная онлайн-запись, напомнили о визите. Замена заняла меньше получаса. Сервис на уровне.</p><div class="quote__by"><span class="quote__ava"><img src="assets/img/faces/person-13.jpg" alt="" decoding="async" loading="lazy" /></span><div><b>Марина Д.</b><span>Kia Sportage</span></div></div><span class="quote__stars">★★★★★</span></div>
+          <div class="quote" aria-hidden="true"><span class="quote__mark">“</span><p>Делали комплекс — масло и три фильтра. Цена вышла адекватная, а разницу в работе двигателя было слышно сразу.</p><div class="quote__by"><span class="quote__ava"><img src="assets/img/faces/person-12.jpg" alt="" decoding="async" loading="lazy" /></span><div><b>Светлана Р.</b><span>Audi A4</span></div></div><span class="quote__stars">★★★★★</span></div>
+          <div class="quote" aria-hidden="true"><span class="quote__mark">“</span><p>Культура общения на высоте. Посоветовали интервал замены под мой стиль езды. Очень довольна результатом.</p><div class="quote__by"><span class="quote__ava"><img src="assets/img/faces/person-5.jpg" alt="" decoding="async" loading="lazy" /></span><div><b>Людмила Ф.</b><span>Ford Kuga</span></div></div><span class="quote__stars">★★★★★</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+      <div class="container container--wide">
+        <div class="split" style="align-items:start">
+          <div class="split__body">
+            <span class="kicker" data-reveal>Вопросы и ответы</span>
+            <h2 class="h-xl" data-reveal data-delay="0.05">Коротко о<br />главном</h2>
+            <p class="text-muted" data-reveal data-delay="0.1">Не нашли ответ? Позвоните — подскажем всё за минуту.</p>
+            <div data-reveal data-delay="0.15"><a class="btn btn--ghost" href="#">+7 (900) 085-53-53</a></div>
+          </div>
+          <div class="faq" data-reveal>
+            <div class="faq__item"><button class="faq__q">Как часто нужно менять масло?<span class="faq__ico"></span></button><div class="faq__a"><div class="faq__a-inner">Для большинства легковых авто — каждые 8 000–10 000 км или раз в год. Точный интервал зависит от двигателя, типа масла и условий эксплуатации. Подскажем оптимальный именно для вас.</div></div></div>
+            <div class="faq__item"><button class="faq__q">Сколько длится замена?<span class="faq__ico"></span></button><div class="faq__a"><div class="faq__a-inner">Стандартная замена масла с фильтром — 15–25 минут. Комплексное ТО с несколькими фильтрами — до часа. Поскольку работаем по записи, вам не придётся ждать.</div></div></div>
+            <div class="faq__item"><button class="faq__q">Можно ли приехать со своим маслом?<span class="faq__ico"></span></button><div class="faq__a"><div class="faq__a-inner">Да, мы выполним замену с вашими материалами. Но всегда проверим соответствие допускам производителя, чтобы обезопасить двигатель.</div></div></div>
+            <div class="faq__item"><button class="faq__q">Нужна запись или можно без неё?<span class="faq__ico"></span></button><div class="faq__a"><div class="faq__a-inner">Мы советуем записаться — так вы приедете к свободному мастеру без очереди. Но и без записи стараемся принять как можно быстрее.</div></div></div>
+            <div class="faq__item"><button class="faq__q">Есть ли гарантия на работы?<span class="faq__ico"></span></button><div class="faq__a"><div class="faq__a-inner">Да. Мы отвечаем за качество выполненных работ и использованные материалы, а после замены проводим бесплатный контроль уровня и отсутствия утечек.</div></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section--tight">
+      <div class="container container--wide">
+        <div class="cta-band" data-reveal="scale">
+          <img src="assets/img/services/oil-1.jpg" alt="Свежее моторное масло" decoding="async" loading="lazy" />
+          <div class="cta-band__inner">
+            <span class="kicker">Готовы позаботиться об авто?</span>
+            <h2 class="h-xl">Запишитесь на замену<br />масла уже сегодня</h2>
+            <p class="lead">Выберите удобное время — остальное сделаем быстро, качественно и с заботой о вашем двигателе.</p>
+            <div class="hero__actions">
+              <a class="btn btn--primary btn--lg" href="contacts.html#zapys">Записаться онлайн
+                <svg class="btn__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="btn btn--ghost btn--lg" href="#">Позвонить</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container container--wide">
+      <div class="footer__cta">
+        <h2 data-reveal>Время позаботиться<br />о вашем двигателе.</h2>
+        <a class="btn btn--primary btn--lg" href="contacts.html#zapys" data-reveal>Записаться на замену
+          <svg class="btn__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="logo" href="index.html"><img class="logo__img" src="assets/img/logo-mark.png" alt="FORMULA OIL — замена масла и фильтров" decoding="async" /></a>
+          <p>Профессиональный сервис замены масла и фильтров. Заботимся о двигателе так, будто он наш собственный.</p>
+        </div>
+        <div class="footer__col"><h5>Навигация</h5><a href="index.html">Главная</a><a href="services.html">Услуги</a><a href="about.html">О нас</a><a href="contacts.html">Контакты</a></div>
+        <div class="footer__col"><h5>Услуги</h5><a href="services.html">Замена масла</a><a href="services.html">Замена фильтров</a><a href="services.html">Диагностика</a><a href="services.html">Промывка системы</a></div>
+        <div class="footer__col"><h5>Контакты</h5><p>ул. Промышленная,<br />178</p><a href="#">+7 (900) 085-53-53</a><a href="#">+7 (900) 086-53-53</a><p>Пн–Сб · 9:00–21:00</p></div>
+      </div>
+
+      <div class="footer__word" aria-hidden="true">FORMULA OIL</div>
+
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> FORMULA OIL. Все права защищены. Демо-версия сайта.</p>
+        <a class="to-top" href="#" data-totop>Наверх
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+        <div class="footer__socials">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14 8h2V5h-2a3 3 0 0 0-3 3v2H9v3h2v6h3v-6h2l1-3h-3V8a1 1 0 0 1 1-1z"/></svg></a>
+          <a href="#" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 4 3 11l5 2 2 6 3-4 5 4z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="assets/js/vendor/gsap.min.js"></script>
+  <script defer src="assets/js/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="assets/js/vendor/ScrollToPlugin.min.js"></script>
+  <script defer src="assets/js/app.js"></script>
+</body>
+</html>
